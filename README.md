@@ -1,0 +1,2 @@
+# twojadomena.pl
+twojadomena.pl
